@@ -1,5 +1,6 @@
-langchain>=0.2.0
-langchain-ollama
-langchain-core
-langchain-community
+langchain_openai
+langchain_core
 python-dotenv
+streamlit
+langchain_community
+langserve
